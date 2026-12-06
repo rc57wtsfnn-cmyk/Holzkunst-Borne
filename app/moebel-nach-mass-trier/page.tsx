@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Möbel nach Maß in Trier | Einbauschränke – Holzkunst Borne",
+  title: "Massivholzmöbel nach Maß | Trier & Luxemburg",
   description:
-    "Maßmöbel vom Schreinermeister in Trier: Einbauschränke, Garderoben, Badmöbel, TV-Boards und Tische, individuell geplant und gefertigt.",
+    "Individuelle Massivholzmöbel, Esstische, Einbauschränke und Garderoben vom Schreinermeister in Trierweiler. Maßanfertigungen für Trier und Luxemburg.",
   alternates: { canonical: "/moebel-nach-mass-trier" },
 };
 
@@ -52,6 +53,29 @@ export default function MassmoebelTrierPage() {
             </p>
             <Link href="/projekte#moebel" className="inline-block text-gold underline underline-offset-4">Ausgewählte Maßmöbel ansehen</Link>
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line px-6 py-20 md:px-12 md:py-24">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-tight">Massivholzmöbel und individuelle Einzelstücke</h2>
+          <div className="mt-12 grid gap-10 md:grid-cols-2">
+            <article>
+              <div className="relative aspect-[4/3] overflow-hidden"><Image src="/images/IMG-20260625-WA0006.jpg" alt="Meisterstück Slatewave aus Rüster mit Steinfurnier" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" /></div>
+              <h3 className="mt-6 font-serif text-2xl">Designmöbel und Unikate</h3>
+              <p className="mt-4 font-sans text-sm leading-[1.9] text-muted">Ausgewählte Hölzer, individuelle Formen und sorgfältig abgestimmte Materialkombinationen machen jedes Einzelstück besonders. Das Meisterstück Slatewave verbindet Rüster mit Steinfurnier und zeigt, wie freie Gestaltung und handwerkliche Präzision zusammenwirken.</p>
+            </article>
+            <article>
+              <div className="relative aspect-[4/3] overflow-hidden"><Image src="/images/IMG-20260625-WA0014.jpg" alt="Maßgefertigter Einbauschrank in einer Dachschräge mit Eichen-Regalnische" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" /></div>
+              <h3 className="mt-6 font-serif text-2xl">Einbauschränke und Garderoben</h3>
+              <p className="mt-4 font-sans text-sm leading-[1.9] text-muted">Maßmöbel nutzen Schrägen, Nischen und Raumhöhen gezielt aus. Innenaufteilung, Fronten, Oberflächen und Beschläge richten sich nach Nutzung und Einrichtung.</p>
+            </article>
+          </div>
+          <h3 className="mt-12 font-serif text-2xl">Esstische aus Massivholz nach Maß</h3>
+          <p className="mt-4 max-w-3xl font-sans text-sm leading-[1.9] text-muted">Ob massive Eiche, eine natürliche Baumkante oder eine individuell ausgewählte Tischform: Länge, Breite, Oberfläche und Gestell werden passend zum Raum geplant. Holzart und Konstruktion werden auf den jeweiligen Entwurf abgestimmt.</p>
+          <h3 className="mt-10 font-serif text-2xl">Was kostet ein Möbelstück nach Maß?</h3>
+          <p className="mt-4 max-w-3xl font-sans text-sm leading-[1.9] text-muted">Die Kosten hängen von Abmessungen, Material, Konstruktion, Oberflächen und Montageaufwand ab. Eine Skizze, Maße und Fotos des Raums helfen bei der ersten Einschätzung und einem individuellen Angebot.</p>
+          <Link href="/kontakt#anfrage" className="mt-10 inline-block border border-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-gold hover:bg-gold hover:text-ink">Individuelles Möbel anfragen</Link>
         </div>
       </section>
 
