@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Treppenbauer für Trier & Luxemburg | Holzkunst Borne",
+  title: "Treppenbauer Trier & Luxemburg | Holztreppen nach Maß",
   description:
-    "Individuell geplante Holztreppen vom Schreinermeister: Faltwerktreppen, moderne Treppen und passende Geländer für Trier, Trierweiler und Luxemburg.",
+    "Holztreppen vom Schreinermeister: Faltwerktreppen, Kragarmtreppen, massive Eichenstufen und Treppenverkleidungen für Trier und Luxemburg. Projekt anfragen.",
   alternates: { canonical: "/treppenbau-trier-luxemburg" },
 };
 
@@ -53,6 +54,39 @@ export default function TreppenbauPage() {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line px-6 py-20 md:px-12 md:py-24">
+        <div className="mx-auto max-w-7xl">
+          <span className="eyebrow mb-5 block">Treppen aus der eigenen Werkstatt</span>
+          <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-tight">Holztreppen nach Maß: Bauarten und Referenzen</h2>
+          <div className="mt-12 grid gap-10 md:grid-cols-2">
+            <article>
+              <div className="relative aspect-[4/3] overflow-hidden"><Image src="/images/IMG-20260625-WA0012.jpg" alt="Freischwebende Holztreppe mit indirekter LED-Beleuchtung von Holzkunst Borne" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" /></div>
+              <h3 className="mt-6 font-serif text-2xl">Kragarmtreppen und freischwebende Holztreppen</h3>
+              <p className="mt-4 font-sans text-sm leading-[1.9] text-muted">Bei einer Kragarmtreppe stehen die einzelnen Stufen optisch frei im Raum. Wandaufbau, tragfähige Befestigung und Absturzsicherung müssen bereits in der Planung berücksichtigt werden. Holzart, Geländer und Beleuchtung werden passend zum Raum abgestimmt.</p>
+            </article>
+            <article>
+              <div className="relative aspect-[4/3] overflow-hidden"><Image src="/images/IMG-20260625-WA0011.jpg" alt="Beleuchtete Massivholztreppe im Flur von Holzkunst Borne" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" /></div>
+              <h3 className="mt-6 font-serif text-2xl">Massivholztreppen und Treppenverkleidungen</h3>
+              <p className="mt-4 font-sans text-sm leading-[1.9] text-muted">Auch eine vorhandene Betontreppe lässt sich mit maßgefertigten Holzstufen gestalten. Aufmaß, Stufenstärken, Anschlüsse und Oberfläche werden auf den Bestand abgestimmt. Eine indirekte Beleuchtung kann die Gestaltung ergänzen.</p>
+            </article>
+          </div>
+          <h3 className="mt-12 font-serif text-2xl">Faltwerktreppen aus Eiche</h3>
+          <p className="mt-4 max-w-3xl font-sans text-sm leading-[1.9] text-muted">Das charakteristische Faltwerk verbindet Tritt- und Setzstufen zu einer durchgehenden, klaren Form. Konstruktion, Holzstärke und Befestigung richten sich nach der Einbausituation.</p>
+          <Link href="/projekte#treppen" className="mt-7 inline-block text-gold underline underline-offset-4">Weitere Treppenreferenzen ansehen</Link>
+        </div>
+      </section>
+      <section className="bg-ink2 px-6 py-20 md:px-12 md:py-24">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-tight">Häufige Fragen zum Treppenbau</h2>
+          <div className="mt-8 max-w-3xl space-y-8 font-sans text-sm leading-[1.9] text-muted">
+            <div><h3 className="font-serif text-2xl text-cream">Was kostet eine Holztreppe nach Maß?</h3><p className="mt-3">Bauart, Geschosshöhe, Anzahl der Stufen, Holzart, Geländer, Unterkonstruktion und Montage bestimmen den Preis. Für eine konkrete Kalkulation werden die Einbausituation und die gewünschten Details benötigt.</p></div>
+            <div><h3 className="font-serif text-2xl text-cream">Kann eine vorhandene Betontreppe mit Holz verkleidet werden?</h3><p className="mt-3">Das ist bei geeigneter Einbausituation möglich. Vor der Fertigung werden Maße, Untergrund, Anschlüsse und die erforderlichen Stufenhöhen geprüft.</p></div>
+            <div><h3 className="font-serif text-2xl text-cream">Welche Informationen werden für eine Anfrage benötigt?</h3><p className="mt-3">Fotos, ein Grundriss oder eine Skizze, die ungefähren Maße sowie Angaben zu Holzart, Geländer und Einbauort helfen bei der ersten Einschätzung.</p></div>
+          </div>
+          <Link href="/kontakt#anfrage" className="mt-10 inline-block border border-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-gold hover:bg-gold hover:text-ink">Treppenprojekt anfragen</Link>
         </div>
       </section>
 
