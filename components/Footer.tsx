@@ -3,6 +3,12 @@ import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="border-t border-line bg-ink px-6 py-6 md:px-12">
+      <nav aria-label="Leistungen" className="mb-6 flex flex-wrap justify-center gap-x-8 gap-y-3 border-b border-line pb-6 font-sans text-xs text-muted md:justify-start">
+        <Link href="/treppenbau-trier-luxemburg" className="transition-colors hover:text-cream">Treppenbau Trier &amp; Luxemburg</Link>
+        <Link href="/moebel-nach-mass-trier" className="transition-colors hover:text-cream">Massivholzmöbel nach Maß</Link>
+        <Link href="/schreiner-trier" className="transition-colors hover:text-cream">Schreiner für Trier</Link>
+      </nav>
+
       <div className="flex flex-col items-center justify-between gap-3 text-center md:flex-row md:text-left">
         <div className="flex flex-col items-center gap-2 font-sans text-[0.72rem] tracking-[0.08em] text-muted md:flex-row md:gap-8">
           <span>Julian Borne</span>
