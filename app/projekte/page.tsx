@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ProjectShowcase from "@/components/ProjectShowcase";
 
 export const metadata: Metadata = {
@@ -22,6 +23,12 @@ export default function ProjektePage() {
       </section>
 
       <ProjectShowcase />
+      <section className="border-t border-line px-6 py-12 md:px-12">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="font-serif text-3xl">Ein Esstisch aus einer einzigen Eichenbohle?</h2>
+          <Link href="/mammuttisch-eiche" className="mt-4 inline-block font-sans text-sm text-goldlt underline underline-offset-4">Mammuttische aus Eiche entdecken</Link>
+        </div>
+      </section>
     </>
   );
 }

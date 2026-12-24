@@ -170,9 +170,9 @@ export default function Home() {
       <section className="grid items-stretch md:grid-cols-[5fr_7fr]">
         <div className="order-2 flex flex-col justify-center bg-ink p-8 md:order-1 md:p-20">
           <Reveal>
-            <span className="eyebrow mb-5 block">XXL Mammuteiche</span>
+            <span className="eyebrow mb-5 block">XXL Mammuttische aus Eiche</span>
             <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-[1.08]">
-              Ein Tisch, an dem
+              Mammuttische, an denen
               <br />
               man{" "}
               <ScrollUnderline>
@@ -190,8 +190,8 @@ export default function Home() {
               Dein Tisch, nach deinen Maßen.
             </p>
             <div className="mt-10">
-              <MagneticButton href="/kontakt" variant="gold">
-                Eigenen Tisch anfragen
+              <MagneticButton href="/mammuttisch-eiche" variant="gold">
+                Mammuttische entdecken
               </MagneticButton>
             </div>
           </Reveal>

@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 const links = [
   { href: "/", label: "Start" },
   { href: "/projekte", label: "Projekte" },
+  { href: "/mammuttisch-eiche", label: "Mammuttische" },
   { href: "/kontakt", label: "Über uns & Kontakte" },
 ];
 
@@ -69,7 +70,7 @@ export default function Nav() {
         </span>
       </Link>
 
-      <nav className="hidden items-center gap-12 md:flex">
+      <nav className="hidden items-center gap-5 lg:gap-10 min-[960px]:flex">
         {links.map((l) => {
           const active = l.href === "/" ? pathname === "/" : pathname.startsWith(l.href);
           return (
@@ -104,7 +105,7 @@ export default function Nav() {
       <button
         aria-label="Menü"
         onClick={() => setOpen((v) => !v)}
-        className="relative z-[230] -m-2.5 flex h-11 w-11 flex-col items-center justify-center gap-[5px] p-2.5 md:hidden"
+        className="relative z-[230] -m-2.5 flex h-11 w-11 flex-col items-center justify-center gap-[5px] p-2.5 min-[960px]:hidden"
       >
         <motion.span
           animate={open ? { rotate: 45, y: 6.5 } : { rotate: 0, y: 0 }}
@@ -133,7 +134,7 @@ export default function Nav() {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.3 }}
           onClick={() => setOpen(false)}
-          className="fixed inset-0 z-[180] bg-ink/70 backdrop-blur-sm md:hidden"
+          className="fixed inset-0 z-[180] bg-ink/70 backdrop-blur-sm min-[960px]:hidden"
         />
       )}
     </AnimatePresence>
@@ -145,7 +146,7 @@ export default function Nav() {
           animate={{ x: 0 }}
           exit={{ x: "100%" }}
           transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-y-0 right-0 z-[190] flex w-3/4 max-w-xs flex-col justify-center gap-5 border-l border-line bg-ink2 px-10 md:hidden"
+          className="fixed inset-y-0 right-0 z-[190] flex w-3/4 max-w-xs flex-col justify-center gap-5 border-l border-line bg-ink2 px-10 min-[960px]:hidden"
         >
           {[...links, { href: "/kontakt", label: "Projekt anfragen", cta: true }].map((l, i) => (
             <motion.div

@@ -72,7 +72,7 @@ export default function MassmoebelTrierPage() {
             </article>
           </div>
           <h3 className="mt-12 font-serif text-2xl">Esstische aus Massivholz nach Maß</h3>
-          <p className="mt-4 max-w-3xl font-sans text-sm leading-[1.9] text-muted">Ob massive Eiche, eine natürliche Baumkante oder eine individuell ausgewählte Tischform: Länge, Breite, Oberfläche und Gestell werden passend zum Raum geplant. Holzart und Konstruktion werden auf den jeweiligen Entwurf abgestimmt.</p>
+          <p className="mt-4 max-w-3xl font-sans text-sm leading-[1.9] text-muted">Ob massive Eiche, eine natürliche Baumkante oder eine individuell ausgewählte Tischform: Länge, Breite, Oberfläche und Gestell werden passend zum Raum geplant. Holzart und Konstruktion werden auf den jeweiligen Entwurf abgestimmt. Besonders große Esstische aus einer einzigen Eichenbohle findest du bei meinen <Link href="/mammuttisch-eiche" className="text-gold underline underline-offset-4">XXL Mammut- und Monolithtischen</Link>.</p>
           <h3 className="mt-10 font-serif text-2xl">Was kostet ein Möbelstück nach Maß?</h3>
           <p className="mt-4 max-w-3xl font-sans text-sm leading-[1.9] text-muted">Die Kosten hängen von Abmessungen, Material, Konstruktion, Oberflächen und Montageaufwand ab. Eine Skizze, Maße und Fotos des Raums helfen bei der ersten Einschätzung und einem individuellen Angebot.</p>
           <Link href="/kontakt#anfrage" className="mt-10 inline-block border border-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-gold hover:bg-gold hover:text-ink">Individuelles Möbel anfragen</Link>

@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/kontakt`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/schreiner-trier`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/treppenbau-trier-luxemburg`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE}/mammuttisch-eiche`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE}/moebel-nach-mass-trier`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
   ];
 }
