@@ -5,8 +5,8 @@ import { beforeImage, afterImage, projects } from "@/lib/images";
 
 const BASE = "https://holzkunst-borne.com";
 const URL = BASE + "/parkett-schleifen-trier";
-const title = "Parkett schleifen Trier | Parkettrenovierung & Versiegelung";
-const description = "Parkett abschleifen, aufarbeiten, ölen oder versiegeln lassen in Trier und Umgebung. Schreinermeister Julian Borne – echte Vorher-Nachher-Referenzen und persönliche Beratung.";
+const title = "Parkett schleifen Trier, Bitburg & Luxemburg";
+const description = "Parkett schleifen, renovieren, ölen und mit Wasserlack versiegeln in Trier, Bitburg und Luxemburg. Schreinermeister Julian Borne – echte Referenzen und Beratung.";
 const heroAlt = "Abgeschliffener und mit wasserbasiertem Parkettlack versiegelter Boden nach der Aufarbeitung durch Holzkunst Borne";
 
 export const metadata: Metadata = {
@@ -37,6 +37,7 @@ const structuredData = {
       areaServed: [
         { "@type": "Place", name: "Trier" },
         { "@type": "Place", name: "Trierweiler" },
+        { "@type": "Place", name: "Bitburg" },
         { "@type": "Place", name: "Region Trier" },
         { "@type": "Country", name: "Luxemburg" },
       ],
@@ -59,11 +60,11 @@ const steps = [
 ];
 
 const faqs = [
-  { question: "Was kostet Parkett schleifen in Trier pro Quadratmeter?", answer: "Der Preis hängt von der Fläche, dem Zustand des Bodens, dem Schleifaufwand, eventuellen Reparaturen und der gewünschten Oberflächenbehandlung ab. Auch Randarbeiten, Sockelleisten und die Zugänglichkeit können eine Rolle spielen. Mit Fotos, der ungefähren Quadratmeterzahl und dem Ort kann ich dein Vorhaben zunächst einschätzen und ein individuelles Angebot erstellen." },
+  { question: "Was kostet Parkett schleifen pro Quadratmeter?", answer: "Der Preis hängt von der Fläche, dem Zustand des Bodens, dem Schleifaufwand, eventuellen Reparaturen und der gewünschten Oberflächenbehandlung ab. Auch Randarbeiten, Sockelleisten und die Zugänglichkeit können eine Rolle spielen. Mit Fotos, der ungefähren Quadratmeterzahl und dem Ort kann ich dein Vorhaben zunächst einschätzen und ein individuelles Angebot erstellen." },
   { question: "Kann jedes Parkett abgeschliffen werden?", answer: "Massivholzparkett lässt sich bei ausreichender verbleibender Stärke häufig mehrfach renovieren. Bei Mehrschichtparkett muss insbesondere die verbliebene Nutzschicht geprüft werden. Laminat kann dagegen nicht wie echtes Holzparkett abgeschliffen werden." },
   { question: "Parkett ölen oder versiegeln – was ist besser?", answer: "Eine geölte Oberfläche unterstreicht die natürliche Holzoptik und lässt sich je nach System lokal auffrischen. Eine Lackversiegelung bildet einen schützenden Film und ist im Alltag häufig pflegeleicht. Welche Variante passt, hängt von der Beanspruchung, dem gewünschten Aussehen und deinen Pflegegewohnheiten ab." },
   { question: "Wie lange dauert eine Parkettrenovierung?", answer: "Das hängt von der Fläche, vom Zustand, vom notwendigen Reparatur- und Schleifaufwand sowie von der gewählten Oberfläche ab. Den Zeitpunkt, ab dem du den Boden begehen, möblieren und reinigen kannst, stimmen wir anhand der verwendeten Produkte und ihrer Trocknungszeiten ab." },
-  { question: "Kannst du auch Fischgrätparkett und alte Dielen aufarbeiten?", answer: "Ja, sofern die vorhandene Substanz es zulässt. Bei Fischgrätparkett, Stabparkett oder Holzdielen prüfe ich den Aufbau, die Verlegung und die vorhandene Nutzschicht, bevor die Bearbeitung geplant wird." },
+  { question: "Kannst du auch Würfelparkett, Fischgrätparkett und alte Dielen aufarbeiten?", answer: "Ja, sofern die vorhandene Substanz es zulässt. Bei Würfelparkett, Fischgrätparkett, Stabparkett oder Holzdielen prüfe ich den Aufbau, die Verlegung und die vorhandene Nutzschicht, bevor die Bearbeitung geplant wird." },
 ];
 
 export default function ParkettSchleifenPage() {
@@ -80,12 +81,12 @@ export default function ParkettSchleifenPage() {
             <div>
               <span className="eyebrow mb-5 block">Holzkunst Borne · Schreinermeister Julian Borne</span>
               <h1 className="max-w-4xl font-serif text-[clamp(2.8rem,6vw,5.4rem)] leading-[1.05]">
-                Parkett schleifen in Trier.
+                Parkett schleifen
                 <br />
-                <em className="italic text-gold">Altes Holz. Neuer Glanz.</em>
+                <em className="italic text-gold">in Trier, Bitburg und Luxemburg.</em>
               </h1>
               <p className="mt-8 max-w-2xl font-sans text-lg font-light leading-[1.85] text-cream/75">
-                Kratzer, Laufspuren, Flecken oder eine stumpfe Oberfläche? Ein vorhandener Holzboden muss nicht gleich ersetzt werden. Als Schreinermeister arbeite ich Parkett und geeignete Holzdielen in Trier, Trierweiler und Umgebung auf – vom Abschleifen bis zur neuen geölten oder versiegelten Oberfläche.
+                Kratzer, Laufspuren, Flecken oder eine stumpfe Oberfläche? Ein vorhandener Holzboden muss nicht gleich ersetzt werden. Als Schreinermeister arbeite ich Parkett und geeignete Holzdielen in Trier, Bitburg, Trierweiler und Luxemburg auf – vom Abschleifen bis zur neuen geölten oder versiegelten Oberfläche.
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <Link href="/kontakt#anfrage" className="border border-gold bg-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-ink transition-colors hover:bg-goldlt">Parkettaufarbeitung anfragen</Link>
@@ -119,6 +120,21 @@ export default function ParkettSchleifenPage() {
                   <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-contain" />
                 </a>
                 <figcaption className="mt-3 font-sans text-sm text-cream/70">{photo.label}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <h3 className="mt-14 font-serif text-2xl">Würfelparkett schleifen und aufarbeiten</h3>
+          <p className="mt-3 max-w-2xl font-sans text-sm leading-[1.9] text-cream/75">Auch klassisches Würfelparkett (Mosaikparkett) lässt sich bei geeigneter Substanz erhalten und neu aufarbeiten. Diese Bilder zeigen den Boden während der Oberflächenbehandlung.</p>
+          <div className="mt-7 grid gap-6 md:grid-cols-2">
+            {[
+              { src: "/images/parkett-referenzen/wuerfelparkett-oberflaechenbehandlung.webp", alt: "Abgeschliffenes Würfelparkett während der Oberflächenbehandlung – Sichtbarer Unterschied zur unbehandelten Holzfläche", caption: "Würfelparkett während der Oberflächenbehandlung" },
+              { src: "/images/parkett-referenzen/wuerfelparkett-aufarbeitung.webp", alt: "Mosaikparkett bei der Aufarbeitung mit sichtbarem Übergang zwischen behandelter und unbehandelter Fläche", caption: "Einblick in die Parkettaufarbeitung" },
+            ].map((photo) => (
+              <figure key={photo.src}>
+                <a href={photo.src} target="_blank" rel="noopener noreferrer" aria-label={photo.alt + " – Foto vergrößern"} className="relative block aspect-[3/4] overflow-hidden border border-line bg-ink2">
+                  <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover object-center" />
+                </a>
+                <figcaption className="mt-3 font-sans text-sm text-cream/70">{photo.caption}</figcaption>
               </figure>
             ))}
           </div>
@@ -180,7 +196,7 @@ export default function ParkettSchleifenPage() {
       <section className="border-t border-line bg-ink2 px-6 py-20 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 md:gap-20">
           <div>
-            <span className="eyebrow mb-5 block">Trier · Trierweiler · Region &amp; Luxemburg</span>
+            <span className="eyebrow mb-5 block">Trier · Bitburg · Trierweiler · Luxemburg</span>
             <h2 className="font-serif text-[clamp(2rem,4vw,3.2rem)] leading-tight">Dein Parkett hat ein zweites Leben verdient.</h2>
           </div>
           <div className="space-y-5 font-sans text-sm font-light leading-[1.9] text-cream/75">
