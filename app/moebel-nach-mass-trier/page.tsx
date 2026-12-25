@@ -58,6 +58,36 @@ const structuredData = {
   ],
 };
 
+const referenceProjects = [
+  {
+    id: "tv-lowboard",
+    title: "Schwebendes TV-Board nach Maß",
+    text: "Strukturierte Holzfronten treffen auf einen hellen Korpus und indirekte LED-Beleuchtung. Die Detailaufnahme zeigt den gezinkten Schubkasten aus Eiche und die plastische Struktur der Front.",
+    photos: [
+      { src: "/images/moebel-referenzen/tv-lowboard-strukturfront-led.webp", alt: "Maßgefertigtes schwebendes TV-Lowboard mit strukturierten Holzfronten und violetter LED-Beleuchtung", caption: "Gesamtansicht" },
+      { src: "/images/moebel-referenzen/tv-lowboard-eiche-schubkasten-detail.webp", alt: "Detail eines gezinkten Eichenschubkastens mit strukturierter Massivholzfront am TV-Board", caption: "Schubkasten und Holzverbindung" },
+    ],
+  },
+  {
+    id: "eiche-vitrine",
+    title: "Eichenvitrine mit beleuchteten Glasböden",
+    text: "Markante Holzmaserung, eine natürliche Baumkante und beleuchtete Glasböden setzen die Vitrine in Szene. Die offene Ansicht zeigt den Innenraum mit seinen separat wirkenden Glasebenen.",
+    photos: [
+      { src: "/images/moebel-referenzen/eiche-vitrine-led-geschlossen.webp", alt: "Schmale maßgefertigte Eichenvitrine mit natürlicher Baumkante, Glasfront und integrierter Beleuchtung", caption: "Vitrine im Wohnraum" },
+      { src: "/images/moebel-referenzen/eiche-vitrine-glasboeden-led.webp", alt: "Geöffnete Eichenvitrine mit beleuchteten Glasböden und sichtbarer Holzmaserung", caption: "Glasböden und Innenansicht" },
+    ],
+  },
+  {
+    id: "garderobe",
+    title: "Einbaugarderobe mit Lamellen und Sitzbank",
+    text: "Ein raumhoher Schrank, eine Sitznische mit Holzlamellen und integrierter Stauraum nutzen den vorhandenen Platz. Hinter den schlichten Fronten sorgen Fächer und Kleiderstangen für eine durchdachte Innenaufteilung.",
+    photos: [
+      { src: "/images/moebel-referenzen/garderobe-eiche-lamellen-geschlossen.webp", alt: "Individuelle Einbaugarderobe mit hellen grifflosen Fronten, Holzlamellen und Sitzbank", caption: "Garderobe mit geschlossenen Fronten" },
+      { src: "/images/moebel-referenzen/garderobe-einbauschrank-innenaufteilung.webp", alt: "Geöffneter maßgefertigter Garderobenschrank mit Fächern, Kleiderstangen und Schuhklappe", caption: "Innenaufteilung und Stauraum" },
+    ],
+  },
+] as const;
+
 const steps = [
   { title: "Idee und Aufmaß", text: "Wir besprechen den Raum, deinen Bedarf und die Details. Maße und Einbausituation bilden die Grundlage für den Entwurf." },
   { title: "Material und Gestaltung", text: "Holz, Oberfläche, Farben, Griffe und Innenaufteilung stimmen wir passend zur Nutzung und zum übrigen Raum ab." },
@@ -86,7 +116,7 @@ export default function MassmoebelTrierPage() {
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <Link href="/kontakt#anfrage" className="border border-gold bg-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-ink transition-colors hover:bg-goldlt">Möbelprojekt anfragen</Link>
-                <Link href="/projekte#moebel" className="border border-cream/40 px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-cream transition-colors hover:border-cream">Möbelprojekte ansehen</Link>
+                <Link href="#referenzen" className="border border-cream/40 px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-cream transition-colors hover:border-cream">Möbelprojekte ansehen</Link>
               </div>
             </div>
             <figure>
@@ -95,6 +125,37 @@ export default function MassmoebelTrierPage() {
               </div>
               <figcaption className="mt-3 font-sans text-sm text-cream/70">Referenzprojekt · Schwebendes Lowboard aus Nussbaum und Stein</figcaption>
             </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="referenzen" className="scroll-mt-24 border-b border-line px-6 py-20 md:px-12 md:py-28">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-tight">Möbel nach Maß aus meiner Werkstatt</h2>
+          <div className="mt-12 divide-y divide-line border-y border-line">
+            {referenceProjects.map((project) => (
+              <article key={project.id} id={project.id} className="grid items-center gap-8 py-10 md:py-14 lg:grid-cols-[minmax(0,0.65fr)_minmax(0,1.35fr)] lg:gap-16">
+                <div>
+                  <h3 className="font-serif text-[clamp(1.7rem,3vw,2.6rem)] leading-tight">{project.title}</h3>
+                  <p className="mt-4 max-w-md font-sans text-sm leading-[1.9] text-cream/75">{project.text}</p>
+                </div>
+                <div className="grid grid-cols-2 items-start gap-3 sm:gap-6">
+                  {project.photos.map((photo) => (
+                    <figure key={photo.src} className="min-w-0">
+                      <a href={photo.src} target="_blank" rel="noopener noreferrer" aria-label={photo.alt + " – Foto vergrößern"} className="group relative block aspect-[3/4] overflow-hidden border border-line bg-ink2 focus-visible:outline-2 focus-visible:outline-goldlt">
+                        <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 1023px) 45vw, 33vw" className="object-contain transition-transform duration-500 group-hover:scale-[1.025]" />
+                        <span aria-hidden="true" className="absolute bottom-2 right-2 grid h-8 w-8 place-items-center rounded-full bg-ink/80 font-sans text-lg text-cream">↗</span>
+                      </a>
+                      <figcaption className="mt-3 font-sans text-xs leading-relaxed text-cream/70 sm:text-sm">{photo.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="mt-9 flex flex-wrap items-center gap-5">
+            <Link href="/kontakt#anfrage" className="border border-gold bg-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-ink transition-colors hover:bg-goldlt">Eigenes Möbel anfragen</Link>
+            <Link href="/projekte#moebel" className="font-sans text-sm text-goldlt underline underline-offset-4">Weitere Referenzen ansehen</Link>
           </div>
         </div>
       </section>
