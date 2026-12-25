@@ -7,7 +7,7 @@ const BASE = "https://holzkunst-borne.com";
 const URL = BASE + "/parkett-schleifen-trier";
 const title = "Parkett schleifen Trier | Parkettrenovierung & Versiegelung";
 const description = "Parkett abschleifen, aufarbeiten, ölen oder versiegeln lassen in Trier und Umgebung. Schreinermeister Julian Borne – echte Vorher-Nachher-Referenzen und persönliche Beratung.";
-const heroAlt = "Abgeschliffener und geölter Parkettboden nach der Aufarbeitung durch Holzkunst Borne";
+const heroAlt = "Abgeschliffener und mit wasserbasiertem Parkettlack versiegelter Boden nach der Aufarbeitung durch Holzkunst Borne";
 
 export const metadata: Metadata = {
   title,
@@ -96,7 +96,7 @@ export default function ParkettSchleifenPage() {
               <a href={afterImage} target="_blank" rel="noopener noreferrer" aria-label="Foto des aufgearbeiteten Parkettbodens vergrößern" className="relative block aspect-[4/3] overflow-hidden border border-line">
                 <Image src={afterImage} alt={heroAlt} fill preload sizes="(max-width: 1024px) 100vw, 45vw" className="object-cover" />
               </a>
-              <figcaption className="mt-3 font-sans text-sm text-cream/70">Echte Referenz · Aufgearbeiteter Parkettboden</figcaption>
+              <figcaption className="mt-3 font-sans text-sm text-cream/70">Echte Referenz · Abgeschliffen und mit Wasserlack versiegelt</figcaption>
             </figure>
           </div>
         </div>
@@ -107,12 +107,12 @@ export default function ParkettSchleifenPage() {
           <span className="eyebrow mb-5 block">Aus Ranz mach Glanz</span>
           <h2 className="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-tight">Parkett aufarbeiten: Vorher und Nachher</h2>
           <p className="mt-5 max-w-2xl font-sans text-sm font-light leading-[1.9] text-cream/75">
-            An diesem Projekt siehst du, wie sich das Erscheinungsbild eines alten Holzbodens durch Abschleifen und eine neue Oberfläche verändern kann. Die Maserung kommt wieder zur Geltung, ohne den vorhandenen Boden zu ersetzen.
+            An diesem Projekt siehst du, wie sich das Erscheinungsbild eines alten Holzbodens durch Abschleifen und eine neue Versiegelung mit Wasserlack verändern kann. Die Maserung kommt wieder zur Geltung, ohne den vorhandenen Boden zu ersetzen.
           </p>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {[
               { src: beforeImage, alt: "Abgenutztes, fleckiges Parkett vor dem Abschleifen und Aufarbeiten", label: "Vorher · Abgenutzte Oberfläche" },
-              { src: afterImage, alt: heroAlt, label: "Nachher · Abgeschliffen und geölt" },
+              { src: afterImage, alt: heroAlt, label: "Nachher · Abgeschliffen und mit Wasserlack lackiert" },
             ].map((photo) => (
               <figure key={photo.src}>
                 <a href={photo.src} target="_blank" rel="noopener noreferrer" aria-label={photo.alt + " – Foto vergrößern"} className="relative block aspect-[4/3] overflow-hidden border border-line bg-ink2">

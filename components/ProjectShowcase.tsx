@@ -198,7 +198,7 @@ export default function ProjectShowcase() {
                     Vorher / Nachher
                   </h3>
                   <p className="mx-auto mb-10 mt-4 max-w-lg font-sans text-[0.92rem] font-light leading-[1.9] text-muted">
-                    Ein alter Boden muss nicht raus. Abschleifen, ölen, aufarbeiten — und
+                    Ein alter Boden muss nicht raus. Hier wurde das Parkett abgeschliffen und mit Wasserlack versiegelt — und
                     aus müde wird Charakter. Zieh den Regler.
                   </p>
                   <BeforeAfter />

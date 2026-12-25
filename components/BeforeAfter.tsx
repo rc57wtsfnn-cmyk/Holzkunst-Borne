@@ -19,7 +19,7 @@ export default function BeforeAfter({
   before = beforeImage,
   after = afterImage,
   beforeAlt = "Parkett vor der Aufarbeitung — verwittert und fleckig",
-  afterAlt = "Parkett nach der Aufarbeitung — abgeschliffen und geölt",
+  afterAlt = "Parkett nach der Aufarbeitung — abgeschliffen und mit Wasserlack versiegelt",
   beforeLabel = "Vorher",
   afterLabel = "Nachher",
 }: Props) {
