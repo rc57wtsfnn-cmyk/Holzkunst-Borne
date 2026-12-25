@@ -6,8 +6,8 @@ Website für Holzkunst Borne (Tischlermeister Julian Borne, Trierweiler-Udelfang
 
 - **Next.js 16** (App Router), als statischer Export (`output: "export"`)
 - **Tailwind CSS 4** + **Motion** (Animationen) + **Lenis** (Smooth Scroll)
-- Hosting: **Cloudflare Pages** (Auto-Deploy bei jedem Push)
-- Kontaktformular: **Cloudflare Pages Function** + **Brevo** (E-Mail-Versand, EU)
+- Hosting: **Cloudflare Workers** mit statischen Assets (Auto-Deploy bei Push auf `main`)
+- Kontaktformular: Cloudflare Worker + **Brevo** (E-Mail-Versand, EU)
 
 ## Lokal entwickeln
 
@@ -22,21 +22,28 @@ npm run dev        # Dev-Server auf http://localhost:3000
 npm run build      # erzeugt statischen Export im Ordner out/
 ```
 
-## Deployment (Cloudflare Pages)
+## Deployment (Cloudflare Workers)
 
-Cloudflare Pages ist mit diesem GitHub-Repo verbunden. **Jeder Push auf `main`
-löst automatisch einen neuen Deploy aus.** Einstellungen im Cloudflare-Projekt:
+Der Produktions-Worker `holzkunst-born` ist über Cloudflare Workers Builds mit diesem
+GitHub-Repo verbunden. Ein Push auf `main` löst einen Build und anschließend ein Deployment aus.
 
-- **Build-Command:** `npm run build`
-- **Output-Verzeichnis:** `out`
-- **Environment-Variable:** `BREVO_API_KEY` (API-Key aus dem Brevo-Account)
+- **Production branch:** `main`
+- **Build command:** `npm run build`
+- **Deploy command:** `npx wrangler deploy`
+- **Root directory:** `/`
+- **Statische Assets:** `out/`, Binding `ASSETS` (siehe [wrangler.jsonc](wrangler.jsonc))
+- **Worker-Secret:** `BREVO_API_KEY` (in Cloudflare unter Variables and secrets hinterlegen; niemals ins Repository schreiben)
+
+Die bestehenden Domains `holzkunst-borne.com` und `www.holzkunst-borne.com`
+sind in der Wrangler-Konfiguration eingetragen.
 
 ## Kontaktformular
 
-Das Formular auf `/kontakt` postet an die Cloudflare Pages Function unter
-[`functions/api/kontakt.ts`](functions/api/kontakt.ts). Die verschickt die Anfrage
-per Brevo an `info@holzkunst-borne.com`. Ohne gültigen `BREVO_API_KEY` (Env-Var in
-Cloudflare) kommt keine Mail an — der Nutzer sieht dann die Fehlermeldung.
+Die Formulare auf `/kontakt` und `/mammuttisch-eiche` senden Anfragen an
+`/api/kontakt`. [worker.mjs](worker.mjs) verwendet dafür den bestehenden Handler
+[`functions/api/kontakt.ts`](functions/api/kontakt.ts) aus der früheren
+Pages-Konfiguration. Der Versand erfolgt per Brevo an `info@holzkunst-borne.com`.
+Ohne gültigen `BREVO_API_KEY` erscheint eine Fehlermeldung statt einer Versandbestätigung.
 
 ## Inhalte ändern
 
