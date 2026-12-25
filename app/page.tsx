@@ -19,9 +19,9 @@ const leistungen = [
   {
     num: "02",
     title: "Parkett & Böden",
-    text: "Fischgrät, Landhausdiele, Massivholz — Verlegung und Aufarbeitung. Alte Böden bekommen ein zweites Leben.",
+    text: "Parkett schleifen, ölen und versiegeln – ebenso Verlegung von Fischgrät, Landhausdielen und Massivholz. Alte Böden bekommen ein zweites Leben.",
     img: teaserImages.parkett,
-    href: "/projekte#parkett",
+    href: "/parkett-schleifen-trier",
   },
   {
     num: "03",

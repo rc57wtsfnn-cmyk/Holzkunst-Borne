@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 const links = [
   { href: "/", label: "Start" },
   { href: "/treppenbau-trier-luxemburg", label: "Treppenbau" },
+  { href: "/parkett-schleifen-trier", label: "Parkett" },
   { href: "/moebel-nach-mass-trier", label: "Möbel nach Maß" },
   { href: "/mammuttisch-eiche", label: "Mammuttische" },
   { href: "/projekte", label: "Projekte" },
@@ -72,7 +73,7 @@ export default function Nav() {
         </span>
       </Link>
 
-      <nav className="hidden items-center gap-5 2xl:gap-8 min-[1200px]:flex">
+      <nav className="hidden items-center gap-5 2xl:gap-8 min-[1360px]:flex">
         {links.map((l) => {
           const active = l.href === "/" ? pathname === "/" : pathname.startsWith(l.href);
           return (
@@ -108,7 +109,7 @@ export default function Nav() {
         aria-label="Menü"
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className="relative z-[230] -m-2.5 flex h-11 w-11 flex-col items-center justify-center gap-[5px] p-2.5 min-[1200px]:hidden"
+        className="relative z-[230] -m-2.5 flex h-11 w-11 flex-col items-center justify-center gap-[5px] p-2.5 min-[1360px]:hidden"
       >
         <motion.span
           animate={open ? { rotate: 45, y: 6.5 } : { rotate: 0, y: 0 }}
@@ -137,7 +138,7 @@ export default function Nav() {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.3 }}
           onClick={() => setOpen(false)}
-          className="fixed inset-0 z-[180] bg-ink/70 backdrop-blur-sm min-[1200px]:hidden"
+          className="fixed inset-0 z-[180] bg-ink/70 backdrop-blur-sm min-[1360px]:hidden"
         />
       )}
     </AnimatePresence>
@@ -149,7 +150,7 @@ export default function Nav() {
           animate={{ x: 0 }}
           exit={{ x: "100%" }}
           transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-y-0 right-0 z-[190] flex w-3/4 max-w-xs flex-col gap-3 overflow-y-auto border-l border-line bg-ink2 px-8 py-28 min-[1200px]:hidden"
+          className="fixed inset-y-0 right-0 z-[190] flex w-3/4 max-w-xs flex-col gap-3 overflow-y-auto border-l border-line bg-ink2 px-8 py-28 min-[1360px]:hidden"
         >
           {[...links, { href: "/kontakt", label: "Projekt anfragen", cta: true }].map((l, i) => (
             <motion.div

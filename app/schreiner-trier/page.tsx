@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const services = [
   { title: "Treppen nach Maß", text: "Holztreppen, Faltwerktreppen und individuelle Lösungen – geplant für Raum, Stil und Alltag.", href: "/treppenbau-trier-luxemburg", link: "Treppenbau für Trier und Luxemburg" },
   { title: "Möbel nach Maß", text: "Einbauschränke, Garderoben, Badmöbel und Esstische, gefertigt passend zu deinem Zuhause.", href: "/moebel-nach-mass-trier", link: "Maßmöbel ansehen" },
-  { title: "Parkett und Türen", text: "Parkett verlegen und aufarbeiten sowie Innentüren, sauber geplant und fachgerecht eingebaut.", href: "/projekte#parkett", link: "Arbeiten ansehen" },
+  { title: "Parkett und Türen", text: "Parkett verlegen und aufarbeiten sowie Innentüren, sauber geplant und fachgerecht eingebaut.", href: "/parkett-schleifen-trier", link: "Parkett schleifen und aufarbeiten" },
 ];
 
 export default function SchreinerTrierPage() {
