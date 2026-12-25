@@ -132,7 +132,7 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.7, ease: [0.22, 1, 0.36, 1] }}
             className="mt-8 max-w-md font-sans text-[0.92rem] font-light leading-[1.8] tracking-[0.04em] text-cream/85 [text-shadow:0_1px_14px_rgba(17,12,8,0.7)]"
           >
-            Handgefertigte Holzarbeiten aus der Region Trier · Jedes Stück ein Unikat.
+            Handgefertigte Holzarbeiten für Trier, Bitburg und Luxemburg · Jedes Stück ein Unikat.
           </motion.p>
 
           <motion.div

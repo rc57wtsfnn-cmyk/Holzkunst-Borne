@@ -4,8 +4,8 @@ import Image from "next/image";
 
 const BASE = "https://holzkunst-borne.com";
 const URL = BASE + "/treppenbau-trier-luxemburg";
-const title = "Treppenbauer Trier & Luxemburg | Holztreppen nach Maß";
-const description = "Individuelle Eichen- und Holztreppen vom Schreinermeister: Faltwerktreppen, Kragarmtreppen, Glasgeländer und Treppenverkleidungen in Trier und Luxemburg.";
+const title = "Treppenbau Trier, Bitburg & Luxemburg";
+const description = "Individuelle Eichen- und Holztreppen vom Schreinermeister: Faltwerktreppen, Kragarmtreppen, Glasgeländer und Treppenverkleidungen in Trier, Bitburg und Luxemburg.";
 const image = "/images/IMG-20260625-WA0010.jpg";
 
 export const metadata: Metadata = {
@@ -43,7 +43,7 @@ const structuredData = {
       "@id": URL + "#service",
       serviceType: "Treppenbau, Holztreppen nach Maß und Treppenverkleidung",
       provider: { "@type": "LocalBusiness", name: "Holzkunst Borne", url: BASE, telephone: "+4916092962709" },
-      areaServed: [{ "@type": "Place", name: "Region Trier" }, { "@type": "Country", name: "Luxemburg" }],
+      areaServed: [{ "@type": "Place", name: "Region Trier" }, { "@type": "City", name: "Bitburg" }, { "@type": "Country", name: "Luxemburg" }],
       url: URL,
       description,
     },
@@ -79,10 +79,10 @@ export default function TreppenbauPage() {
               <h1 className="max-w-4xl font-serif text-[clamp(2.8rem,6vw,5.4rem)] leading-[1.05]">
                 Holztreppen nach Maß
                 <br />
-                <em className="font-serif italic text-gold">für Trier und Luxemburg.</em>
+                <em className="font-serif italic text-gold">für Trier, Bitburg und Luxemburg.</em>
               </h1>
               <p className="mt-8 max-w-2xl font-sans text-lg font-light leading-[1.85] text-cream/75">
-                Eine Holztreppe prägt den ganzen Raum. Als Schreinermeister plane und fertige ich individuelle Faltwerktreppen, Kragarmtreppen und Treppenverkleidungen – passend zu deinem Zuhause in Trier, Trierweiler oder Luxemburg. Von der Beratung bis zur Montage begleite ich dein Projekt persönlich.
+                Eine Holztreppe prägt den ganzen Raum. Als Schreinermeister plane und fertige ich individuelle Faltwerktreppen, Kragarmtreppen und Treppenverkleidungen – passend zu deinem Zuhause in Trier, Bitburg oder Luxemburg. Von der Beratung bis zur Montage begleite ich dein Projekt persönlich.
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <Link href="/kontakt#anfrage" className="border border-gold bg-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-ink transition-colors hover:bg-goldlt">Treppe anfragen</Link>
@@ -177,21 +177,21 @@ export default function TreppenbauPage() {
       <section className="bg-ink2 px-6 py-20 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 md:gap-20">
           <div>
-            <span className="eyebrow mb-5 block">Trier · Trierweiler · Luxemburg</span>
+            <span className="eyebrow mb-5 block">Trier · Trierweiler · Bitburg · Luxemburg</span>
             <h2 className="font-serif text-[clamp(2rem,4vw,3.2rem)] leading-tight">
               Vom ersten Aufmaß bis zur fertigen Treppe.
             </h2>
           </div>
           <div className="space-y-5 font-sans text-sm font-light leading-[1.9] text-cream/75">
             <p>
-              Meine Werkstatt liegt in Trierweiler-Udelfangen, nahe Trier und der luxemburgischen Grenze. Ich betreue Treppenprojekte in der Region persönlich und stimme die Ausführung direkt mit dir ab.
+              Meine Werkstatt liegt in Trierweiler-Udelfangen, nahe Trier und der luxemburgischen Grenze. Als Treppenbauer betreue ich Projekte in Trier, im Raum Bitburg und in Luxemburg persönlich und stimme die Ausführung direkt mit dir ab.
             </p>
             <p>
               Für eine erste Einschätzung besprechen wir Einbausituation, Maße, gewünschte Holzart und Stil. Danach erhältst du eine abgestimmte Planung und ein konkretes Angebot.
             </p>
             <div className="flex flex-wrap gap-5 pt-2">
               <Link href="/kontakt#anfrage" className="text-goldlt underline underline-offset-4">Unverbindlich Kontakt aufnehmen</Link>
-              <Link href="/schreiner-trier" className="text-gold underline underline-offset-4">Weitere Schreinerarbeiten in Trier</Link>
+              <Link href="/schreiner-trier" className="text-gold underline underline-offset-4">Weitere Schreinerarbeiten in der Region</Link>
             </div>
           </div>
         </div>

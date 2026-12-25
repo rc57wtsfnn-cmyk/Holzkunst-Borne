@@ -207,7 +207,7 @@ export default function ParkettSchleifenPage() {
               <a href="tel:+4916092962709" className="inline-flex items-center text-goldlt underline underline-offset-4">0160 92962709</a>
               <a href="https://wa.me/4916092962709?text=Hallo%20Julian%2C%20ich%20m%C3%B6chte%20mein%20Parkett%20aufarbeiten%20lassen." target="_blank" rel="noopener noreferrer" className="inline-flex items-center text-goldlt underline underline-offset-4">WhatsApp</a>
             </div>
-            <Link href="/schreiner-trier" className="inline-block text-gold underline underline-offset-4">Weitere Schreinerarbeiten in Trier</Link>
+            <Link href="/schreiner-trier" className="inline-block text-gold underline underline-offset-4">Weitere Schreinerarbeiten in der Region</Link>
           </div>
         </div>
       </section>

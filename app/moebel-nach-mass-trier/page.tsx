@@ -4,8 +4,8 @@ import Image from "next/image";
 
 const BASE = "https://holzkunst-borne.com";
 const URL = BASE + "/moebel-nach-mass-trier";
-const title = "Möbel nach Maß Trier & Luxemburg | Schreinermeister";
-const description = "Einbauschränke, Garderoben, Badmöbel, TV-Boards und Massivholztische nach Maß. Individuell geplant und gefertigt bei Trier, auch für Luxemburg.";
+const title = "Möbel nach Maß Trier, Bitburg & Luxemburg";
+const description = "Einbauschränke, Garderoben, Badmöbel, TV-Boards und Massivholztische nach Maß. Vom Schreinermeister für Trier, Bitburg und Luxemburg.";
 const image = "/images/IMG-20260625-WA0007.jpg";
 
 export const metadata: Metadata = {
@@ -43,7 +43,7 @@ const structuredData = {
       "@id": URL + "#service",
       serviceType: "Möbelbau und individuelle Einbaumöbel nach Maß",
       provider: { "@type": "LocalBusiness", name: "Holzkunst Borne", url: BASE, telephone: "+4916092962709" },
-      areaServed: [{ "@type": "Place", name: "Region Trier" }, { "@type": "Country", name: "Luxemburg" }],
+      areaServed: [{ "@type": "Place", name: "Region Trier" }, { "@type": "City", name: "Bitburg" }, { "@type": "Country", name: "Luxemburg" }],
       url: URL,
       description,
     },
@@ -109,10 +109,10 @@ export default function MassmoebelTrierPage() {
               <h1 className="max-w-4xl font-serif text-[clamp(2.8rem,6vw,5.4rem)] leading-[1.05]">
                 Möbel nach Maß
                 <br />
-                <em className="font-serif italic text-gold">für Trier und Luxemburg.</em>
+                <em className="font-serif italic text-gold">für Trier, Bitburg und Luxemburg.</em>
               </h1>
               <p className="mt-8 max-w-2xl font-sans text-lg font-light leading-[1.85] text-cream/75">
-                Ein Möbelstück, das genau in deinen Raum passt: Als Schreinermeister plane und fertige ich individuelle Einbauschränke, Garderoben, Badmöbel, TV-Boards und Tische in meiner Werkstatt in Trierweiler – für Kunden in Trier, der Umgebung und Luxemburg.
+                Ein Möbelstück, das genau in deinen Raum passt: Als Schreinermeister plane und fertige ich individuelle Einbauschränke, Garderoben, Badmöbel, TV-Boards und Tische in meiner Werkstatt in Trierweiler – für Kunden in Trier, Bitburg und Luxemburg.
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <Link href="/kontakt#anfrage" className="border border-gold bg-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-ink transition-colors hover:bg-goldlt">Möbelprojekt anfragen</Link>
@@ -263,12 +263,12 @@ export default function MassmoebelTrierPage() {
       <section className="px-6 py-20 md:px-12 md:py-24">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <div>
-            <span className="eyebrow mb-5 block">Trier · Trierweiler · Großraum Luxemburg</span>
+            <span className="eyebrow mb-5 block">Trier · Trierweiler · Bitburg · Luxemburg</span>
             <h2 className="max-w-2xl font-serif text-[clamp(2rem,4vw,3.2rem)] leading-tight">
               Dein Raum. Deine Maße. Ein Schreinermeister als Ansprechpartner.
             </h2>
             <p className="mt-5 max-w-2xl font-sans text-sm font-light leading-[1.9] text-cream/75">
-              Ich berate dich persönlich, plane das Möbel passend zur Einbausituation und stimme Material und Ausführung mit dir ab. Meine Werkstatt befindet sich in Trierweiler-Udelfangen.
+              Ich berate dich persönlich, plane das Möbel passend zur Einbausituation und stimme Material und Ausführung mit dir ab. Von meiner Werkstatt in Trierweiler-Udelfangen aus betreue ich auch Möbelprojekte und Einbauten im Raum Bitburg.
             </p>
           </div>
           <Link href="/kontakt#anfrage" className="shrink-0 border border-gold px-7 py-3.5 font-sans text-sm uppercase tracking-[0.16em] text-gold transition-colors hover:bg-gold hover:text-ink">Projekt besprechen</Link>

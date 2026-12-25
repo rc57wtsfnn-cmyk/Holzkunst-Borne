@@ -9,7 +9,7 @@ import KontaktStatus from "@/components/KontaktStatus";
 export const metadata: Metadata = {
   title: "Über uns & Kontakte",
   description:
-    "Julian Borne — Schreinermeister in 5. Generation aus Trierweiler-Udelfangen bei Trier. Maßarbeit für die Region Trier und den Großraum Luxemburg. Jetzt unverbindlich anfragen.",
+    "Julian Borne — Schreinermeister in 5. Generation aus Trierweiler-Udelfangen bei Trier. Maßarbeit für Trier, Bitburg und Luxemburg. Jetzt unverbindlich anfragen.",
   alternates: { canonical: "/kontakt" },
 };
 
@@ -88,7 +88,7 @@ export default function KontaktPage() {
                 gefertigt mit höchster Präzision, hochwertigen Materialien und viel
                 Liebe zum Detail. Ob maßgefertigte Möbel, exklusive Garderoben,
                 stilvolle Treppen, hochwertige Türen oder Parkettarbeiten — ich setze
-                Ihre Wünsche mit handwerklicher Perfektion um.
+                Ihre Wünsche mit handwerklicher Perfektion um. Ich betreue Projekte in Trier, Bitburg und Luxemburg.
               </p>
               <p>
                 Ich nehme mir Zeit für eine persönliche Beratung, arbeite zuverlässig

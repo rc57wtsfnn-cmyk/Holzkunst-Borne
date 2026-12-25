@@ -8,7 +8,7 @@ import { mammutBohlen } from "@/lib/mammuttische";
 const BASE = "https://holzkunst-borne.com";
 const URL = BASE + "/mammuttisch-eiche";
 const title = "Mammuttisch aus Eiche | XXL Monolith-Esstisch nach Maß";
-const description = "Handgefertigte XXL Mammuttische aus einer einzigen massiven Eichenbohle: Monolith-Esstische und Konferenztische nach Maß vom Schreinermeister. Trier, Luxemburg und weitere Regionen auf Anfrage.";
+const description = "Handgefertigte XXL Mammuttische aus einer einzigen massiven Eichenbohle: Monolith-Esstische und Konferenztische nach Maß vom Schreinermeister. Trier, Bitburg, Luxemburg und weitere Regionen auf Anfrage.";
 
 export const metadata: Metadata = {
   title,
@@ -31,7 +31,7 @@ const faqs = [
   ["Ist ein Esstisch mit 300 cm Länge möglich?", "Ja, die Auswahl umfasst für kommende Projekte Eichenbohlen mit etwa 3 m Roh­länge. Das tatsächliche Fertigmaß richtet sich nach der gewählten Bohle, ihren Endrissen, der Kantenbearbeitung und dem Zuschnitt. Kleinere Maße sind ebenfalls möglich."],
   ["Kann ich eine 120 oder 130 cm breite Tischplatte wählen?", "Besonders breite Bohlen sind für große Tafeln interessant. Die natürliche Baumkante kann an verschiedenen Stellen unterschiedlich breit sein. Ich prüfe deshalb die nutzbare Breite der konkreten Bohle, bevor wir das endgültige Maß vereinbaren."],
   ["Was kostet ein Mammuttisch aus Eiche?", "Der Preis hängt von der konkreten Bohle, den Maßen, der Oberfläche, der Gestaltung des Gestells und dem Aufwand ab. Nach der Auswahl erhältst du ein individuelles Angebot. Die Anfrage auf dieser Seite ist unverbindlich."],
-  ["Sind Lieferung und Aufbau möglich?", "Abholung in Trierweiler-Udelfangen sowie Lieferung und Aufbau in der Region Trier und Luxemburg können individuell abgestimmt werden. Auch weiter entfernte Lieferorte prüfe ich auf Anfrage. Bei einer sehr schweren, einteiligen Tischplatte klären wir vorab Zugang, Türen, Treppen und Transportkosten."],
+  ["Sind Lieferung und Aufbau möglich?", "Abholung in Trierweiler-Udelfangen sowie Lieferung und Aufbau im Raum Trier und Bitburg sowie in Luxemburg können individuell abgestimmt werden. Auch weiter entfernte Lieferorte prüfe ich auf Anfrage. Bei einer sehr schweren, einteiligen Tischplatte klären wir vorab Zugang, Türen, Treppen und Transportkosten."],
   ["Kann ich den Tisch als Konferenztisch planen lassen?", "Ja. Ein großer Monolith-Tisch eignet sich auch für repräsentative Besprechungsräume. Die Ausführung, Beinfreiheit, Zahl der Sitzplätze und mögliche Sonderwünsche stimmen wir gemeinsam ab."],
 ] as const;
 
@@ -54,7 +54,7 @@ const structuredData = {
       "@id": URL + "#service",
       serviceType: "Anfertigung von XXL Mammuttischen, Monolith-Esstischen und Konferenztischen aus Eiche nach Maß",
       provider: { "@type": "LocalBusiness", name: "Holzkunst Borne", url: BASE, telephone: "+4916092962709" },
-      areaServed: [{ "@type": "Place", name: "Region Trier" }, { "@type": "Country", name: "Luxemburg" }],
+      areaServed: [{ "@type": "Place", name: "Region Trier" }, { "@type": "City", name: "Bitburg" }, { "@type": "Country", name: "Luxemburg" }],
       url: URL,
       description,
     },

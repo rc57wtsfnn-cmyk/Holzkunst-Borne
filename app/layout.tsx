@@ -27,17 +27,21 @@ const OG_IMAGE = "/images/og-treppe.jpg"; // Landscape-Crop des Hero-Startbilds 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Schreinermeister Trier & Luxemburg | Treppen, Parkett & Maßmöbel",
+    default: "Schreiner Trier, Bitburg & Luxemburg | Holzkunst Borne",
     template: "%s – Holzkunst Borne",
   },
   description:
-    "Schreinermeister in 5. Generation aus Trierweiler bei Trier: handgefertigte Treppen, Parkett und Maßmöbel. Maßarbeit für die Region Trier und den Großraum Luxemburg. Jedes Stück ein Unikat.",
+    "Schreinermeister in 5. Generation aus Trierweiler bei Trier: handgefertigte Treppen, Parkett und Maßmöbel. Maßarbeit für Trier, Bitburg und Luxemburg. Jedes Stück ein Unikat.",
   keywords: [
     "Schreiner Trier",
     "Tischler Trier",
     "Treppenbau Trier",
     "Treppenbauer Trier",
     "Schreiner Luxemburg",
+    "Schreiner Bitburg",
+    "Treppenbau Bitburg",
+    "Möbel nach Maß Bitburg",
+    "Parkett schleifen Bitburg",
     "Möbel nach Maß Trier",
     "Maßmöbel Trier",
     "Parkett verlegen Trier",
@@ -53,7 +57,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Schreinermeister Julian Borne – Handwerk aus der Region Trier",
+    title: "Schreinermeister Julian Borne – für Trier, Bitburg und Luxemburg",
     description:
       "Treppen, Parkett und Maßmöbel. Zeitlos. Modern. Langlebig. Jedes Stück ein Unikat.",
     url: SITE_URL,
@@ -71,7 +75,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Holzkunst Borne – Maßgefertigtes Handwerk aus der Region Trier",
+    title: "Holzkunst Borne – Maßarbeit für Trier, Bitburg und Luxemburg",
     description:
       "Treppen, Parkett und Maßmöbel. Zeitlos. Modern. Langlebig. Jedes Stück ein Unikat.",
     images: [OG_IMAGE],
@@ -89,7 +93,7 @@ const localBusinessJsonLd = {
   "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
   name: "Holzkunst Borne",
   description:
-    "Schreinermeister in 5. Generation aus Trierweiler bei Trier: handgefertigte Treppen, Parkett und Maßmöbel für die Region Trier und den Großraum Luxemburg.",
+    "Schreinermeister in 5. Generation aus Trierweiler bei Trier: handgefertigte Treppen, Parkett und Maßmöbel für Trier, Bitburg und Luxemburg.",
   url: SITE_URL,
   image: `${SITE_URL}${OG_IMAGE}`,
   telephone: "+4916092962709",
@@ -106,6 +110,7 @@ const localBusinessJsonLd = {
   areaServed: [
     { "@type": "Place", name: "Trier" },
     { "@type": "Place", name: "Trierweiler" },
+    { "@type": "City", name: "Bitburg" },
     { "@type": "Place", name: "Großraum Luxemburg" },
   ],
   knowsAbout: [
