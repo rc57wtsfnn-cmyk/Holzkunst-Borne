@@ -11,7 +11,7 @@ import { sculptureImage, diningImage, ctaImage, teaserImages } from "@/lib/image
 const leistungen = [
   {
     num: "01",
-    title: "Treppen",
+    title: "Treppenbau",
     text: "Freischwebend, mit Glasgeländer oder klassisch — Treppen, die Räume in Szene setzen. Auf Wunsch mit indirekter LED-Beleuchtung.",
     img: teaserImages.treppen,
     href: "/treppenbau-trier-luxemburg",
@@ -25,7 +25,7 @@ const leistungen = [
   },
   {
     num: "03",
-    title: "Maßmöbel & Türen",
+    title: "Möbel nach Maß",
     text: "Einbauschränke, Badmöbel, Esstische, Innentüren — gefertigt für den Raum, den du dir vorstellst.",
     img: teaserImages.moebel,
     href: "/moebel-nach-mass-trier",
@@ -156,8 +156,8 @@ export default function Home() {
                 </Reveal>
               ))}
             </ul>
-            <MagneticButton href="/projekte#moebel" variant="ghost">
-              Alle Möbel ansehen
+            <MagneticButton href="/moebel-nach-mass-trier" variant="ghost">
+              Möbel nach Maß entdecken
             </MagneticButton>
           </Reveal>
         </div>

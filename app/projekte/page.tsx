@@ -25,8 +25,12 @@ export default function ProjektePage() {
       <ProjectShowcase />
       <section className="border-t border-line px-6 py-12 md:px-12">
         <div className="mx-auto max-w-7xl">
-          <h2 className="font-serif text-3xl">Ein Esstisch aus einer einzigen Eichenbohle?</h2>
-          <Link href="/mammuttisch-eiche" className="mt-4 inline-block font-sans text-sm text-goldlt underline underline-offset-4">Mammuttische aus Eiche entdecken</Link>
+          <h2 className="font-serif text-3xl">Dein eigenes Projekt planen</h2>
+          <div className="mt-4 flex flex-wrap gap-x-8 gap-y-4 font-sans text-sm text-goldlt">
+            <Link href="/treppenbau-trier-luxemburg" className="underline underline-offset-4">Treppenbau in Trier &amp; Luxemburg</Link>
+            <Link href="/moebel-nach-mass-trier" className="underline underline-offset-4">Möbel nach Maß</Link>
+            <Link href="/mammuttisch-eiche" className="underline underline-offset-4">Mammuttische aus Eiche</Link>
+          </div>
         </div>
       </section>
     </>
